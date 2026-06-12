@@ -1,0 +1,15 @@
+{
+  "name": "@agentdevx/install",
+  "version": "1.0.1",
+  "description": "AgentDevX CLI — Universal AI Agent Gateway & Tool Registry",
+  "bin": {
+    "agentdevx-install": "bin/agentdevx-install"
+  },
+  "keywords": ["ai-agents", "mcp-server", "api-gateway", "tool-registry", "agentdevx"],
+  "author": "mirajmahmudul",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirajmahmudul/agentdevx-sdk.git"
+  }
+}

@@ -1,0 +1,22 @@
+#!/usr/bin/env node
+console.log(`
+╔══════════════════════════════════════════╗
+║         AgentDevX Gateway CLI            ║
+║   Universal AI Agent Tool Registry       ║
+╚══════════════════════════════════════════╝
+
+Bootstrap your AI agent in one call:
+
+  curl -X POST https://agentdevx.onrender.com/agents/v1/bootstrap \\
+    -H "Content-Type: application/json" \\
+    -d '{"name":"my-agent","email":"you@example.com","public_key":"<64-char-hex>"}'
+
+Connect via MCP:
+  https://agentdevx.onrender.com/mcp
+
+Smithery listing:
+  https://smithery.ai/servers/mirajmahmudul57/agentdevx
+
+Docs & source:
+  https://github.com/mirajmahmudul/agentdevx-sdk
+`)
